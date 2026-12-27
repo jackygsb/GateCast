@@ -6,7 +6,11 @@ GateCast tests how a grayscale cue changes recognition of a two-tone image. A gl
 
 ## Verify the reported numbers on CPU
 
-The companion data archive is named **GateCast_OSF_Upload**. The public OSF link is pending. Once available, download the complete archive, including both CSV manifests, and extract it next to the cloned repository. The first command below uses only the Python standard library. It checks every file against the manifest, verifies the 50 checkpoint hashes, and computes summary values from the supplied tables.
+[Zenodo archive (DOI: 10.5281/zenodo.25680372)](https://doi.org/10.5281/zenodo.25680372) · [Download all 83 files as a ZIP](https://zenodo.org/records/25680372/files/GateCast_OSF_Upload.zip?download=1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+ZIP SHA-256: `1bde3ced389f23c764fbe191776370f75513cdf4dcc0d483bcb49bdfee553127`
+
+Extract the archive next to the cloned repository, keeping the **GateCast_OSF_Upload** folder name. The verification command below uses only the Python standard library. It checks every file against the manifest, verifies the 50 checkpoint hashes, and computes summary values from the supplied tables.
 
 ~~~
 git clone https://github.com/jackygsb/GateCast.git
